@@ -1,17 +1,10 @@
-<h1>Resource Descriptions</h1>
-   
 <ul>
-  <li>
-    <a href="#resource-descriptions">Resource Descriptions</a>
-    <ul>
       <li><a href="#rule">Rule</a>
       <li><a href="#mappings">Mappings</a>
       <li><a href="#rulesets">RuleSets</a>
       <li><a href="#rules">Rules</a>
       <li><a href="#countries">Countries</a>
       <li><a href="#states">States</a>
-    </ul>
-  </li>
 </ul>
 
 <h3 id="rule">Rule</h3>
