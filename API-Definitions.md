@@ -1,14 +1,5 @@
-# Introduction
-
-## Mocks
-
-### Create A Rule Set
-![Create Rule Set](https://wiki.benetech.org/download/attachments/61276394/speech+rule+editor_main-page_20150605.PNG?version=1&modificationDate=1433524092299)
-
-### Edit a Rule Set
-![Edit a Rule Set](https://wiki.benetech.org/download/attachments/61276394/speech+rule+editor_editor-form_20150605.PNG?version=1&modificationDate=1433524100974)
-
-<h2>Documentation</h2>
+<h1>Resource Descriptions</h1>
+   
 <ul>
   <li>
     <a href="#resource-descriptions">Resource Descriptions</a>
@@ -21,27 +12,7 @@
       <li><a href="#states">States</a>
     </ul>
   </li>
-  <li><a href="https://github.com/zorkow/speech-rule-engine">Speech Rule Engine</a></li>
-  <li><a href="http://sailsjs.org/#!/documentation/concepts">Sails documentation</a></li>
 </ul>
-
-<ul>
-  <li>
-    <a href="#resource-descriptions">Resource Descriptions</a>
-    <ul>
-      <li><a href="#rule">Rule</a>
-      <li><a href="#mappings">Mappings</a>
-      <li><a href="#rulesets">RuleSets</a>
-      <li><a href="#rules">Rules</a>
-      <li><a href="#countries">Countries</a>
-      <li><a href="#states">States</a>
-    </ul>
-  </li>
-  <li><a href="https://github.com/zorkow/speech-rule-engine">Speech Rule Engine</a></li>
-  <li><a href="http://sailsjs.org/#!/documentation/concepts">Sails documentation</a></li>
-</ul>
-
-<h2 id="resource-descriptions">Resource Descriptions</h2>
 
 <h3 id="rule">Rule</h3>
 <p>This endpoint retrieves a rule by id.</p>
