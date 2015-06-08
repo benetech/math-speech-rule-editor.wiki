@@ -1,6 +1,7 @@
 <ul>
       <li><a href="#rule">Get Rule as JSON</a>
       <li><a href="#create-mapping">Create Mapping</a>
+      <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#mappings">Get a list of all Mappings as JSON</a>
       <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
       <li><a href="#rules">Get a list of all Rules as JSON</a>
@@ -61,7 +62,7 @@
     </code>
 </pre>
 
-<h3 id="rule">Create Mapping</h3>
+<h3 id="create-mapping">Create Mapping</h3>
 <p>This endpoint creates a mapping for the given rule and rule set.</p>
 
 <h4>HTTP Request</h4>
@@ -97,6 +98,53 @@
         <tr>
             <td>speak</td>
             <td>what to say for the given style</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    <code>
+        {
+          "rule": "5575da95cce08ab91be7cf74",
+          "ruleSet": "5575da95cce08ab91be7cf59",
+          "style": "newstyle",
+          "speak": "log",
+          "createdAt": "2015-06-08T18:23:43.042Z",
+          "updatedAt": "2015-06-08T18:23:43.042Z",
+          "id": "5575ddaf74585a341cd4c216"
+        }
+    </code>
+</pre>
+
+<h3 id="update-mapping">Update Mapping</h3>
+<p>This endpoint updates a mapping.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">PUT http://localhost:1337/mapping</code>
+</p>
+
+<h4>Query Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>id</td>
+            <td>ID of mapping</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>speak</td>
+            <td>What to say for the style.</td>
             <td>Yes</td>
         </tr>
     </tbody>
