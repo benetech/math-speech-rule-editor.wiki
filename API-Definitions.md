@@ -1,10 +1,10 @@
 <ul>
-      <li><a href="#rule">Rule</a>
-      <li><a href="#mappings">Mappings</a>
-      <li><a href="#rulesets">RuleSets</a>
-      <li><a href="#rules">Rules</a>
-      <li><a href="#countries">Countries</a>
-      <li><a href="#states">States</a>
+      <li><a href="#rule">Get Rule as JSON</a>
+      <li><a href="#mappings">Get a list of all Mappings as JSON</a>
+      <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
+      <li><a href="#rules">Get a list of all Rules as JSON</a>
+      <li><a href="#countries">Get a list of all Countries as JSON</a>
+      <li><a href="#states">Get a list of all States as JSON</a>
 </ul>
 
 <h3 id="rule">Rule</h3>
