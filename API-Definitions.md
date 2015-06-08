@@ -164,7 +164,7 @@
 <pre class="highlight json">
     <code>
         {
-          "name": "\"New Ruleset\"",
+          "name": "New Ruleset",
           "baseRuleSet": null,
           "status": "Pending",
           "permission": "Private",
