@@ -2,6 +2,7 @@
       <li><a href="#rule">Get Rule as JSON</a>
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
+      <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
       <li><a href="#mappings">Get a list of all Mappings as JSON</a>
       <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
       <li><a href="#rules">Get a list of all Rules as JSON</a>
@@ -165,6 +166,68 @@
             "id": "5575ddaf74585a341cd4c216"
           }
         ]
+    </code>
+</pre>
+
+<h3 id="rule-mappings">Rule Mappings</h3>
+<p>This endpoint returns a list of all existing mappings for the given rule.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">GET http://localhost:1337/rule/mappings/{id}</code>
+</p>
+
+<h4>Query Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>id</td>
+            <td>ID of Rule</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    <code>
+        [
+          {
+            "rule": "5575da95cce08ab91be7cf74",
+            "ruleSet": "5575da95cce08ab91be7cf59",
+            "createdAt": "2015-06-08T18:10:31.676Z",
+            "speak": "hyperbolic sine function",
+            "style": "default",
+            "updatedAt": "2015-06-08T18:10:34.928Z",
+            "id": "5575da97cce08ab91be7d336"
+         },
+         {
+            "rule": "5575da95cce08ab91be7cf74",
+            "ruleSet": "5575da95cce08ab91be7cf59",
+            "createdAt": "2015-06-08T18:10:34.047Z",
+            "speak": "hyperbolic sine",
+            "style": "short",
+            "updatedAt": "2015-06-08T18:10:38.493Z",
+            "id": "5575da9acce08ab91be7d740"
+          },
+          {
+            "rule": "5575da95cce08ab91be7cf74",
+            "ruleSet": "5575da95cce08ab91be7cf59",
+            "style": "newstyle",
+            "speak": "log",
+            "createdAt": "2015-06-08T18:23:43.042Z",
+            "updatedAt": "2015-06-08T18:32:00.875Z",
+            "id": "5575ddaf74585a341cd4c216"
+          } 
+         ]
     </code>
 </pre>
 
