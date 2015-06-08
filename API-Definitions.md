@@ -3,6 +3,7 @@
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
+      <li><a href="#speech">Convert MathML To Text Description</a></li>
       <li><a href="#mappings">Get a list of all Mappings as JSON</a>
       <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
       <li><a href="#rules">Get a list of all Rules as JSON</a>
@@ -71,7 +72,7 @@
     <code class="prettyprint">POST http://localhost:1337/mapping</code>
 </p>
 
-<h4>Query Parameters</h4>
+<h4>Post Parameters</h4>
 <table class="table table-bordered">
     <thead>
         <tr>
@@ -231,6 +232,51 @@
     </code>
 </pre>
 
+<h3 id="speech">Speech</h3>
+<p>This endpoint returns the text description of the given MathML.</p>
+<p>Note: the speech rule engine caches it's rule sets so you must do an export to test your changes.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">POST http://localhost:1337/speech</code>
+</p>
+
+<h4>Post Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>style</td>
+            <td>Preferred style.</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>ruleset</td>
+            <td>Name of Rule Set (Ex. default or mathspeak)</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>mml</td>
+            <td>MathML to convert to text description</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    <code>
+       "latin small letter a log b"
+    </code>
+</pre>
+
 <h3 id="rule">Create Rule Set</h3>
 <p>This endpoint creates a rule set.</p>
 
@@ -239,7 +285,7 @@
     <code class="prettyprint">POST http://localhost:1337/ruleset</code>
 </p>
 
-<h4>Query Parameters</h4>
+<h4>Post Parameters</h4>
 <table class="table table-bordered">
     <thead>
         <tr>
