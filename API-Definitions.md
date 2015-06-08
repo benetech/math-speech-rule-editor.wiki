@@ -154,15 +154,17 @@
 <p>The above command returns JSON structured like this:</p>
 <pre class="highlight json">
     <code>
-        {
-          "rule": "5575da95cce08ab91be7cf74",
-          "ruleSet": "5575da95cce08ab91be7cf59",
-          "style": "newstyle",
-          "speak": "log",
-          "createdAt": "2015-06-08T18:23:43.042Z",
-          "updatedAt": "2015-06-08T18:23:43.042Z",
-          "id": "5575ddaf74585a341cd4c216"
-        }
+        [
+          {
+            "rule": "5575da95cce08ab91be7cf74",
+            "ruleSet": "5575da95cce08ab91be7cf59",
+            "style": "newstyle",
+            "speak": "log",
+            "createdAt": "2015-06-08T18:23:43.042Z",
+            "updatedAt": "2015-06-08T18:32:00.875Z",
+            "id": "5575ddaf74585a341cd4c216"
+          }
+        ]
     </code>
 </pre>
 
