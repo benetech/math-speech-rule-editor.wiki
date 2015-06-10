@@ -3,6 +3,7 @@
       <li><a href="#rule-set">Get RuleSet as JSON</a>
       <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
       <li><a href="#user-content-math-maps">Get Math Maps as JSON</a>
+      <li><a href="#user-content-math-map-categories">Get Math Map's Categories as JSON</a>
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
@@ -176,6 +177,36 @@
         "updatedAt": "2015-06-10T14:01:35.507Z",
         "id": "5578433f6eb5d2ba1bfe3146"
       }
+    ]
+</pre>
+
+<h3 id="mathmap-categories">Math Map Categories</h3>
+<p>This endpoint retrieves a math map's categories as JSON.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">GET http://localhost:1337/mathmap/categories/{id}</code>
+</p>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    [
+      {
+        "mathMap": "5578433f6eb5d2ba1bfe3146",
+        "category": "greek-mathfonts",
+        "createdAt": "2015-06-10T14:01:35.533Z",
+        "updatedAt": "2015-06-10T14:01:35.533Z",
+        "id": "5578433f6eb5d2ba1bfe3147"
+      },
+      {
+        "mathMap": "5578433f6eb5d2ba1bfe3146",
+        "category": "latin-lower-double-accent",
+        "createdAt": "2015-06-10T14:01:35.534Z",
+        "updatedAt": "2015-06-10T14:01:35.534Z",
+        "id": "5578433f6eb5d2ba1bfe3148"
+      },
+      ...
     ]
 </pre>
 
