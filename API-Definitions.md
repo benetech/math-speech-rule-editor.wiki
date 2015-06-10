@@ -4,6 +4,7 @@
       <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
       <li><a href="#user-content-math-maps">Get Math Maps as JSON</a>
       <li><a href="#user-content-math-map-categories">Get Math Map's Categories as JSON</a>
+      <li><a href="#user-content-math-map-category-rules">Get Math Map Category's Rules as JSON</a> 
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
@@ -205,6 +206,80 @@
         "createdAt": "2015-06-10T14:01:35.534Z",
         "updatedAt": "2015-06-10T14:01:35.534Z",
         "id": "5578433f6eb5d2ba1bfe3148"
+      },
+      ...
+    ]
+</pre>
+
+<h3 id="mathmap-category-rules">Math Map Category Rules</h3>
+<p>This endpoint retrieves a math map category's rules as JSON.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">GET http://localhost:1337/mathmapcategory/rules/{id}</code>
+</p>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    [
+      {
+        "mappings": [
+          {
+            "createdAt": "2015-06-10T14:02:16.772Z",
+            "rule": "557843416eb5d2ba1bfe3459",
+            "ruleSet": "5578433f6eb5d2ba1bfe3142",
+            "speak": "combining a",
+            "style": "short",
+            "updatedAt": "2015-06-10T14:02:21.157Z",
+            "id": "557843686eb5d2ba1bfe5df3"
+          },
+          {
+            "createdAt": "2015-06-10T14:02:10.593Z",
+            "rule": "557843416eb5d2ba1bfe3459",
+            "ruleSet": "5578433f6eb5d2ba1bfe3142",
+            "speak": "combining latin small letter a",
+            "style": "default",
+            "updatedAt": "2015-06-10T14:02:12.722Z",
+            "id": "557843626eb5d2ba1bfe58d9"
+          }
+        ],
+        "mathMapCategory": "5578433f6eb5d2ba1bfe3149",
+        "category": "Mn",
+        "key": "0363",
+        "names": null,
+        "createdAt": "2015-06-10T14:01:37.505Z",
+        "updatedAt": "2015-06-10T14:01:37.505Z",
+        "id": "557843416eb5d2ba1bfe3459"
+      },
+      {
+        "mappings": [
+          {
+            "createdAt": "2015-06-10T14:02:13.431Z",
+            "rule": "557843416eb5d2ba1bfe345a",
+            "ruleSet": "5578433f6eb5d2ba1bfe3142",
+            "speak": "combining latin small letter g",
+            "style": "default",
+            "updatedAt": "2015-06-10T14:02:26.745Z",
+            "id": "557843656eb5d2ba1bfe5b62"
+          },
+          {
+            "createdAt": "2015-06-10T14:01:55.067Z",
+            "rule": "557843416eb5d2ba1bfe345a",
+            "ruleSet": "5578433f6eb5d2ba1bfe3142",
+            "speak": "combining g",
+            "style": "short",
+            "updatedAt": "2015-06-10T14:02:10.109Z",
+            "id": "557843536eb5d2ba1bfe4c74"
+          }
+        ],
+        "mathMapCategory": "5578433f6eb5d2ba1bfe3149",
+        "category": "Mn",
+        "key": "1DDA",
+        "names": null,
+        "createdAt": "2015-06-10T14:01:37.505Z",
+        "updatedAt": "2015-06-10T14:01:37.505Z",
+        "id": "557843416eb5d2ba1bfe345a"
       },
       ...
     ]
