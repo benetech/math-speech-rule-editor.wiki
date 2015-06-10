@@ -1,4 +1,6 @@
 <ul>
+      <li>Rule Sets:
+<ul>
       <li><a href="#rule">Get Rule as JSON</a>
       <li><a href="#rule-set">Get RuleSet as JSON</a>
       <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
@@ -8,12 +10,24 @@
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
-      <li><a href="#speech">Convert MathML To Text Description</a></li>
       <li><a href="#mappings">Get a list of all Mappings as JSON</a>
       <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
       <li><a href="#rules">Get a list of all Rules as JSON</a>
-      <li><a href="#countries">Get a list of all Countries as JSON</a>
+      
+</ul>
+<ul>
+<li>Speech Rule Engine:
+<ul>
+      <li><a href="#speech">Convert MathML To Text Description</a></li>
+      <li><a href="#user-content-export-rulesets">Export Rule Sets</a>
+</ul>
+</li>
+<li>Reference Data:
+<ul>
+<li><a href="#countries">Get a list of all Countries as JSON</a>
       <li><a href="#states">Get a list of all States as JSON</a>
+</ul>
+</li>
 </ul>
 
 <h3 id="rule">Rule</h3>
