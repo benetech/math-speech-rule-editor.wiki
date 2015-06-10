@@ -15,7 +15,7 @@
       <li><a href="#rules">Get a list of all Rules as JSON</a>
       
 </ul>
-<ul>
+</li>
 <li>Speech Rule Engine:
 <ul>
       <li><a href="#speech">Convert MathML To Text Description</a></li>
