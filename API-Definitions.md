@@ -189,6 +189,24 @@
     <code class="prettyprint">GET http://localhost:1337/mathmap/categories/{id}</code>
 </p>
 
+<h4>Query Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>id</td>
+            <td>Id of Math Map</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
+
 <h4>Response</h4>
 <p>The above command returns JSON structured like this:</p>
 <pre class="highlight json">
@@ -218,6 +236,24 @@
 <p>
     <code class="prettyprint">GET http://localhost:1337/mathmapcategory/rules/{id}</code>
 </p>
+
+<h4>Query Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>id</td>
+            <td>Id of Math Map Category</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
 
 <h4>Response</h4>
 <p>The above command returns JSON structured like this:</p>
