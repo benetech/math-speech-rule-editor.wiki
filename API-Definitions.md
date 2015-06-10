@@ -1,6 +1,7 @@
 <ul>
       <li><a href="#rule">Get Rule as JSON</a>
       <li><a href="#rule-set">Get RuleSet as JSON</a>
+      <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
@@ -103,6 +104,44 @@
           "updatedAt": "2015-06-10T14:01:35.498Z",
           "id": "5578433f6eb5d2ba1bfe3143"
         }
+    </code>
+</pre>
+
+<h3 id="rule-set">Rule Set Styles</h3>
+<p>This endpoint retrieves a rule set's styles by id.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">GET http://localhost:1337/ruleset/styles/{id}</code>
+</p>
+
+<h4>Query Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>id</td>
+            <td>Id of rule set</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    <code>
+        [
+          "default",
+          "sbrief",
+          "brief"
+        ]
     </code>
 </pre>
 
