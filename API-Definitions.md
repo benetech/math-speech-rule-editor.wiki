@@ -2,7 +2,7 @@
       <li><a href="#rule">Get Rule as JSON</a>
       <li><a href="#rule-set">Get RuleSet as JSON</a>
       <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
-      <li><a href="#mathmaps">Get Math Maps as JSON</a>
+      <li><a href="#user-content-math-maps">Get Math Maps as JSON</a>
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
