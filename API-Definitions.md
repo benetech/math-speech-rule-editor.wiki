@@ -840,7 +840,7 @@
     </code>
 </pre>
 
-<h3 id="export-rulesets">Speech</h3>
+<h3 id="export-rulesets">Export Rulesets</h3>
 <p>This endpoint exports the rule sets for use by the speech rule engine and restarts the server so that the changes are picked up.</p>
 <p>Note: this must be called before testing your changes with the /speech endpoint.</p>
 
