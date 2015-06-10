@@ -18,8 +18,9 @@
 </li>
 <li>Speech Rule Engine:
 <ul>
-      <li><a href="#speech">Convert MathML To Text Description</a></li>
-      <li><a href="#user-content-export-rulesets">Export Rule Sets</a>
+<li><a href="#user-content-export-rulesets">Export Rule Sets</a>      
+<li><a href="#speech">Convert MathML To Text Description</a></li>
+      
 </ul>
 </li>
 <li>Reference Data:
@@ -503,51 +504,6 @@
     </code>
 </pre>
 
-<h3 id="speech">Speech</h3>
-<p>This endpoint returns the text description of the given MathML.</p>
-<p>Note: the speech rule engine caches it's rule sets so you must do an export to test your changes.</p>
-
-<h4>HTTP Request</h4>
-<p>
-    <code class="prettyprint">POST http://localhost:1337/speech</code>
-</p>
-
-<h4>Post Parameters</h4>
-<table class="table table-bordered">
-    <thead>
-        <tr>
-            <th>Parameter</th>
-            <th>Description</th>
-            <th>Required?</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>style</td>
-            <td>Preferred style.</td>
-            <td>Yes</td>
-        </tr>
-        <tr>
-            <td>ruleset</td>
-            <td>Name of Rule Set (Ex. default or mathspeak)</td>
-            <td>Yes</td>
-        </tr>
-        <tr>
-            <td>mml</td>
-            <td>MathML to convert to text description</td>
-            <td>Yes</td>
-        </tr>
-    </tbody>
-</table>
-
-<h4>Response</h4>
-<p>The above command returns JSON structured like this:</p>
-<pre class="highlight json">
-    <code>
-       "latin small letter a log b"
-    </code>
-</pre>
-
 <h3 id="rule">Create Rule Set</h3>
 <p>This endpoint creates a rule set.</p>
 
@@ -836,5 +792,67 @@
           },
           ...
         ]
+    </code>
+</pre>
+
+<h3 id="speech">Speech</h3>
+<p>This endpoint returns the text description of the given MathML.</p>
+<p>Note: the speech rule engine caches it's rule sets so you must do an export to test your changes.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">POST http://localhost:1337/speech</code>
+</p>
+
+<h4>Post Parameters</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required?</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>style</td>
+            <td>Preferred style.</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>ruleset</td>
+            <td>Name of Rule Set (Ex. default or mathspeak)</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>mml</td>
+            <td>MathML to convert to text description</td>
+            <td>Yes</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    <code>
+       "latin small letter a log b"
+    </code>
+</pre>
+
+<h3 id="export-rulesets">Speech</h3>
+<p>This endpoint exports the rule sets for use by the speech rule engine and restarts the server so that the changes are picked up.</p>
+<p>Note: this must be called before testing your changes with the /speech endpoint.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">POST http://localhost:1337/ruleset/export</code>
+</p>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    <code>
+       "Exporting. Please wait while the rulesets are exported. The server will restart in 1 minute."
     </code>
 </pre>
