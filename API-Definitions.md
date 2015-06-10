@@ -2,6 +2,7 @@
       <li><a href="#rule">Get Rule as JSON</a>
       <li><a href="#rule-set">Get RuleSet as JSON</a>
       <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
+      <li><a href="#mathmaps">Get Math Maps as JSON</a>
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
@@ -143,6 +144,39 @@
           "brief"
         ]
     </code>
+</pre>
+
+<h3 id="mathmaps">Math Maps</h3>
+<p>This endpoint retrieves all math maps as JSON.</p>
+
+<h4>HTTP Request</h4>
+<p>
+    <code class="prettyprint">GET http://localhost:1337/mathmaps</code>
+</p>
+
+<h4>Response</h4>
+<p>The above command returns JSON structured like this:</p>
+<pre class="highlight json">
+    [
+      {
+        "name": "units",
+        "createdAt": "2015-06-10T14:01:35.505Z",
+        "updatedAt": "2015-06-10T14:01:35.505Z",
+        "id": "5578433f6eb5d2ba1bfe3144"
+      },
+      {
+        "name": "functions",
+        "createdAt": "2015-06-10T14:01:35.506Z",
+        "updatedAt": "2015-06-10T14:01:35.506Z",
+        "id": "5578433f6eb5d2ba1bfe3145"
+      },
+      {
+        "name": "symbols",
+        "createdAt": "2015-06-10T14:01:35.507Z",
+        "updatedAt": "2015-06-10T14:01:35.507Z",
+        "id": "5578433f6eb5d2ba1bfe3146"
+      }
+    ]
 </pre>
 
 <h3 id="create-mapping">Create Mapping</h3>
