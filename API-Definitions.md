@@ -1,7 +1,9 @@
 <ul>
       <li>Rule Sets:
 <ul>
+      <li><a href="#rules">Get a list of all Rules as JSON</a>
       <li><a href="#rule">Get Rule as JSON</a>
+      <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
       <li><a href="#rule-set">Get RuleSet as JSON</a>
       <li><a href="#rule-set-styles">Get RuleSet's styles as JSON</a>
       <li><a href="#user-content-math-maps">Get Math Maps as JSON</a>
@@ -10,10 +12,6 @@
       <li><a href="#create-mapping">Create Mapping</a>
       <li><a href="#update-mapping">Update Mapping</a>
       <li><a href="#rule-mappings">Get a list of Mappings for the given Rule as JSON</a>
-      <li><a href="#mappings">Get a list of all Mappings as JSON</a>
-      <li><a href="#rulesets">Get a list of all RuleSets as JSON</a>
-      <li><a href="#rules">Get a list of all Rules as JSON</a>
-      
 </ul>
 </li>
 <li>Speech Rule Engine:
