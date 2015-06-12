@@ -347,7 +347,7 @@
 
 <h4>HTTP Request</h4>
 <p>
-    <code class="prettyprint">GET http://localhost:1337/mathmapcategory/{id}/rules</code>
+    <code class="prettyprint">GET http://localhost:1337/mathmap/category/{id}/rules</code>
 </p>
 
 <h4>Query Parameters</h4>
